@@ -14,6 +14,7 @@ I work on getting AI into day-to-day use inside companies: finding the right wor
 |---|---|---|
 | [tender-radar](https://github.com/chaqsiboya/tender-radar) | Triages French public procurement notices with an LLM, with an evaluation harness and a deployment-style write-up | Prototype, unit-tested, not yet measured on live data |
 | [agent-reliability-lab](https://github.com/chaqsiboya/agent-reliability-lab) | Measures how reliably AI agents complete multi-step tasks in synthetic enterprise web apps, with a human-approval gate and a failure taxonomy | Harness built and tested, no real agent results yet |
+| [local-rag-chatbot](https://github.com/chaqsiboya/local-rag-chatbot) | Chatbot that answers only from your documents with citations and refuses when unsure, runs locally, includes an evaluation harness plus guides to run a local LLM and fine tune your own | Built and tested on synthetic documents, not yet run with a real local model |
 
 Work built for an employer is not published here.
 
